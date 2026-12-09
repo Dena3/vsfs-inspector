@@ -1,0 +1,7 @@
+statimg
+*.o
+a.out
+*.dSYM/
+tests/edge_imgs/
+.DS_Store
+.vscode/
